@@ -1,0 +1,84 @@
+[
+  {
+    "name": "PKKMB Prodi Ilmu Komputer UNJ 2025",
+    "role": {
+      "en": "Event Coordinator",
+      "id": "Koordinator Acara"
+    },
+    "start": "Jul 2025",
+    "end": "Sep 2025",
+    "highlights": {
+      "en": [
+        "Designed the event flow for 110+ new students throughout the PKKMB program",
+        "Coordinated the event with committee members, speakers, and Computer Science lecturers of FMIPA UNJ",
+        "Prepared the rundown, assigned MC/Moderator duties, and ensured the event ran on schedule"
+      ],
+      "id": [
+        "Merancang alur kegiatan untuk 110+ mahasiswa baru selama rangkaian PKKMB",
+        "Mengoordinasi jalannya acara bersama panitia, pembicara, dan dosen Ilmu Komputer FMIPA UNJ",
+        "Menyusun rundown, membagi tugas MC/Moderator, dan memastikan ketepatan waktu kegiatan"
+      ]
+    }
+  },
+  {
+    "name": "Workshop UI/UX DESIGN 2025",
+    "role": {
+      "en": "Media Partner & Sponsor Coordinator",
+      "id": "Koordinator Media Partner & Sponsor"
+    },
+    "start": "Jul 2025",
+    "end": "Aug 2025",
+    "highlights": {
+      "en": [
+        "Responsible for sourcing and managing publication media partnerships",
+        "Successfully established collaboration with 8 national media partners in a short time",
+        "Drafted media partnership proposals and maintained professional communication with various external parties"
+      ],
+      "id": [
+        "Bertanggung jawab atas pencarian dan pengelolaan kerja sama media publikasi",
+        "Berhasil menjalin kolaborasi dengan 8 media partner nasional dalam waktu singkat",
+        "Menyusun proposal media partnership dan menjalin komunikasi profesional dengan berbagai pihak eksternal"
+      ]
+    }
+  },
+  {
+    "name": "COMPARE (Computer Academic Care) 2025",
+    "role": {
+      "en": "Chairperson",
+      "id": "Ketua Pelaksana"
+    },
+    "start": "May 2025",
+    "end": "Jul 2025",
+    "highlights": {
+      "en": [
+        "Led a national-scale Data Science webinar held online",
+        "Coordinated 30+ committee members across cohorts and divisions",
+        "Delivered a series of webinars and competitions with 100+ participants from across Indonesia"
+      ],
+      "id": [
+        "Memimpin acara webinar skala nasional bertema Data Science yang diselenggarakan secara daring",
+        "Mengoordinasi 30+ panitia lintas angkatan dan divisi",
+        "Menghadirkan rangkaian webinar dan lomba dengan 100+ peserta dari seluruh Indonesia"
+      ]
+    }
+  },
+  {
+    "name": "Pengabdian Masyarakat",
+    "role": {
+      "en": "Field Coordinator",
+      "id": "Koordinator Lapangan"
+    },
+    "start": "Dec 2024",
+    "end": null,
+    "highlights": {
+      "en": [
+        "Coordinated the activity, ensured smooth logistics, assigned team tasks, and communicated with the orphanage.",
+        "Evaluated the event as part of accountability for the activity."
+      ],
+      "id": [
+        "Mengkoordinasikan jalannya kegiatan, memastikan kelancaran logistik, membagi tugas tim, serta berkomunikasi dengan pihak panti asuhan.",
+        "Mengevaluasi jalannya acara sebagai bentuk tanggung jawab kegiatan."
+      ]
+    }
+  }
+]

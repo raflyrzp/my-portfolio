@@ -1,6 +1,15 @@
 import { promises as fs } from "node:fs";
 import path from "node:path";
-import type { Bio, Project, Experience, Skill, Certificate } from "@/types";
+import type {
+  Bio,
+  Project,
+  Experience,
+  Skill,
+  Certificate,
+  CVConfig,
+  Education,
+  Activity,
+} from "@/types";
 
 const dataDir = path.join(process.cwd(), "data");
 
@@ -74,6 +83,26 @@ export const getExperiences = async (): Promise<Experience[]> => {
     return dateB.getTime() - dateA.getTime();
   });
 };
+
+// CV config is an object (not a list); readJSON falls back to [] on any error.
+export const getCVConfig = async (): Promise<CVConfig | null> => {
+  const cfg = await readJSON<CVConfig | []>("cv.json");
+  return Array.isArray(cfg) ? null : cfg;
+};
+
+const byStartDesc = <T extends { start: string }>(items: T[]) =>
+  [...items].sort(
+    (a, b) => parseDate(b.start).getTime() - parseDate(a.start).getTime()
+  );
+
+export const getEducation = async (): Promise<Education[]> =>
+  byStartDesc(await readJSON<Education[]>("education.json"));
+
+export const getOrganizations = async (): Promise<Activity[]> =>
+  byStartDesc(await readJSON<Activity[]>("organizations.json"));
+
+export const getCommittees = async (): Promise<Activity[]> =>
+  byStartDesc(await readJSON<Activity[]>("committees.json"));
 
 export const getSkills = () => readJSON<Skill[]>("skills.json");
 

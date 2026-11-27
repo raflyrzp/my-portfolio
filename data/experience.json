@@ -103,5 +103,24 @@
       "Multimedia"
     ],
     "logo": "/company/mtryout.png"
+  },
+  {
+    "company": "Kodegiri",
+    "role": "Back End Developer",
+    "type": "Freelance",
+    "start": "Sep 2026",
+    "end": "Nov 2026",
+    "description": {
+      "en": "I joined as a freelance back-end developer to build the REST API behind AESI Academy, a learning platform serving both individual learners and corporate clients. I designed a layered Laravel architecture with role-based access control, integrated payment, video streaming, and email services, and moved heavy work such as certificate generation and payment webhooks into background queues. The result is a reliable API that supports the full journey from course purchase to verifiable certificate.",
+      "id": "Saya bergabung sebagai back-end developer freelance untuk membangun REST API di balik AESI Academy, platform pembelajaran untuk pembelajar individu sekaligus klien korporasi. Saya merancang arsitektur Laravel berlapis dengan kontrol akses berbasis peran, mengintegrasikan layanan pembayaran, video streaming, dan email, serta memindahkan proses berat seperti pembuatan sertifikat dan webhook pembayaran ke antrean latar belakang. Hasilnya adalah API yang andal untuk seluruh alur dari pembelian kursus hingga sertifikat yang dapat diverifikasi."
+    },
+    "skills": [
+      "PHP",
+      "Laravel",
+      "PostgreSQL",
+      "Redis",
+      "REST API",
+      "Backend Architecture"
+    ]
   }
 ]

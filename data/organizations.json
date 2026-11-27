@@ -1,0 +1,40 @@
+[
+  {
+    "name": "BEM Prodi Ilmu Komputer",
+    "role": {
+      "en": "Head of COMPAS Department",
+      "id": "Kepala Departemen COMPAS"
+    },
+    "start": "Mar 2025",
+    "end": "Now",
+    "highlights": {
+      "en": [
+        "Initiated and contributed to academic and non-academic development in technology and related fields.",
+        "Conducted research, prepared educational materials, and organized seminars and workshops to broaden students' academic insight."
+      ],
+      "id": [
+        "Menginisiasi dan berkontribusi pada pengembangan akademik maupun non-akademik di bidang teknologi dan ilmu terkait.",
+        "Melaksanakan riset, menyusun materi edukatif, serta menyelenggarakan seminar dan workshop untuk meningkatkan wawasan akademik mahasiswa."
+      ]
+    }
+  },
+  {
+    "name": "Coding Master",
+    "role": {
+      "en": "Member",
+      "id": "Anggota"
+    },
+    "start": "Jan 2021",
+    "end": "Jun 2021",
+    "highlights": {
+      "en": [
+        "Organized introductory web programming training.",
+        "Guided participants in developing simple web-based projects."
+      ],
+      "id": [
+        "Menyelenggarakan pelatihan dasar pemrograman web.",
+        "Membimbing peserta dalam mengembangkan proyek sederhana berbasis web."
+      ]
+    }
+  }
+]

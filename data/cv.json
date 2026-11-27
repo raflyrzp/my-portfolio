@@ -1,0 +1,52 @@
+{
+  "fileName": "CV {name} (ATS).pdf",
+  "title": "CV - {name}",
+  "header": {
+    "socials": ["linkedin"]
+  },
+  "present": { "en": "Present", "id": "Sekarang" },
+  "idLabel": "ID",
+  "months": {
+    "id": { "May": "Mei", "Aug": "Agt", "Oct": "Okt", "Dec": "Des" }
+  },
+  "sections": [
+    {
+      "type": "education",
+      "heading": { "en": "EDUCATION", "id": "RIWAYAT PENDIDIKAN" }
+    },
+    {
+      "type": "experience",
+      "heading": { "en": "WORK EXPERIENCE", "id": "PENGALAMAN PEKERJAAN" },
+      "bullets": "sentences"
+    },
+    {
+      "type": "projects",
+      "heading": { "en": "PROJECTS", "id": "PROYEK" },
+      "fields": ["description", "result"],
+      "techLabel": { "en": "Tech Stack", "id": "Teknologi" },
+      "limit": null
+    },
+    {
+      "type": "organizations",
+      "heading": {
+        "en": "ORGANIZATIONAL EXPERIENCE",
+        "id": "PENGALAMAN ORGANISASI"
+      }
+    },
+    {
+      "type": "committees",
+      "heading": {
+        "en": "COMMITTEE EXPERIENCE",
+        "id": "PENGALAMAN KEPANITIAAN"
+      }
+    },
+    {
+      "type": "certifications",
+      "heading": { "en": "CERTIFICATIONS", "id": "SERTIFIKASI" }
+    },
+    {
+      "type": "skills",
+      "heading": { "en": "SKILLS", "id": "SKILLS" }
+    }
+  ]
+}

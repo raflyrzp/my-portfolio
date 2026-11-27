@@ -1,0 +1,40 @@
+[
+  {
+    "institution": "Universitas Negeri Jakarta",
+    "degree": {
+      "en": "Bachelor of Computer Science",
+      "id": "S1 Ilmu Komputer"
+    },
+    "start": "2024",
+    "end": "Now",
+    "highlights": {
+      "en": [
+        "Admitted through the UTBK-SNBT national selection with a score of 682",
+        "Active as a staff member of the COMPAS Department at the Computer Science Student Association (BEMP)"
+      ],
+      "id": [
+        "Lulus melalui jalur UTBK-SNBT dengan skor 682",
+        "Aktif sebagai staff Departemen COMPAS di BEMP Ilmu Komputer"
+      ]
+    }
+  },
+  {
+    "institution": "SMKN 64 Jakarta",
+    "degree": {
+      "en": "Software Engineering",
+      "id": "Rekayasa Perangkat Lunak"
+    },
+    "start": "2021",
+    "end": "2024",
+    "highlights": {
+      "en": [
+        "Eligible student ranked 1st out of 42 students",
+        "Led the development project of a Laravel-based LMS"
+      ],
+      "id": [
+        "Merupakan siswa eligible dengan peringkat 1 dari 42 siswa",
+        "Menjadi pimpinan projek pengembangan LMS berbasis Laravel"
+      ]
+    }
+  }
+]

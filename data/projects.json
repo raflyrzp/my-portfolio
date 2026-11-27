@@ -1,6 +1,7 @@
 [
   {
     "title": "E-SPPD",
+    "role": "Fullstack Laravel Developer",
     "description": {
       "en": "A central web initiative built to completely transform how official travel warrants are requested, approved, and tracked across institutions.",
       "id": "Inisiatif web terpusat yang dibangun untuk mengubah total bagaimana surat perintah perjalanan dinas diajukan, disetujui, dan dilacak di seluruh institusi."
@@ -30,6 +31,7 @@
   },
   {
     "title": "Inspira LMS",
+    "role": "Project Leader",
     "description": {
       "en": "A modular digital learning canvas crafted to bridge classrooms, streamline assignment flows, and centralize academic collaboration between teachers and students.",
       "id": "Kanvas pembelajaran digital modular yang dirancang untuk menjembatani ruang kelas, menyederhanakan alur tugas, dan memusatkan kolaborasi akademik antara guru dan siswa."
@@ -59,6 +61,7 @@
   },
   {
     "title": "Academunch",
+    "role": "Project Leader",
     "description": {
       "en": "A secure digital ledger ecosystem engineered to modernize school transactions and eliminate manual cash bottlenecks in canteens and micro-banking systems.",
       "id": "Ekosistem pembukuan digital aman yang dirancang untuk memodernisasi transaksi sekolah dan menghilangkan hambatan uang tunai manual di kantin dan sistem perbankan mikro."
@@ -88,6 +91,7 @@
   },
   {
     "title": "64Mart POS System",
+    "role": "Project Leader",
     "description": {
       "en": "A highly performant, point-of-sale platform refined for instantaneous retail checkouts, high-accuracy item lookups, and unified inventory control.",
       "id": "Platform kasir (point-of-sale) berperforma tinggi yang disempurnakan untuk transaksi ritel instan, pencarian produk berakurasi tinggi, dan kontrol inventaris terpadu."
@@ -117,6 +121,7 @@
   },
   {
     "title": "Sistem Informasi Akademik (SIAKAD) V3",
+    "role": "Backend Developer",
     "description": {
       "en": "A scalable enterprise academic core engineered with non-blocking architectures to manage complex registration, curriculum models, and concurrent database reads smoothly.",
       "id": "Inti akademik perusahaan yang skalabel, dirancang dengan arsitektur non-blocking untuk mengelola pendaftaran kompleks, model kurikulum, dan pembacaan database konkuren secara mulus."
@@ -146,6 +151,7 @@
   },
   {
     "title": "Personal Portfolio Website",
+    "role": "Frontend Developer",
     "description": {
       "en": "A highly interactive digital profile showcasing production-grade code, tailored experiences, and fluid motion design optimized for professional client and recruiter evaluation.",
       "id": "Profil digital interaktif yang menampilkan kode kelas produksi, pengalaman yang disesuaikan, dan desain gerak lancar yang dioptimalkan untuk evaluasi klien profesional dan rekruter."
@@ -211,6 +217,7 @@
   },
   {
     "title": "Resolvery Consulting Company Profile",
+    "role": "Frontend Developer",
     "description": {
       "en": "A corporate company profile engineered with integrated, cloud-backed recruitment pipelines to automate applicant workflows and secure resource handling.",
       "id": "Company profile korporat yang dirancang dengan pipeline rekrutmen terintegrasi berbasis cloud untuk mengotomatisasi alur kerja pelamar dan penanganan berkas yang aman."
@@ -269,6 +276,7 @@
   },
   {
     "title": "Danus.in",
+    "role": "Fullstack Developer",
     "description": {
       "en": "A centralized, full-stack fundraising ecosystem crafted to streamline campus entrepreneurship, fund management, and campaign telemetry for student organizations.",
       "id": "Ekosistem penggalangan dana full-stack terpusat yang dirancang untuk menyederhanakan kewirausahaan kampus, manajemen dana, dan telemetri kampanye untuk organisasi mahasiswa."
@@ -332,6 +340,43 @@
     "result": {
       "en": "The native mobile architecture achieved immediate view render cycles and smooth scrolling. Isolating responsibilities through MVVM patterns guaranteed clean maintenance, while the internal offline caching system empowered users to retain and parse whole articles without any data connectivity.",
       "id": "Implementasi arsitektur mobile native ini berhasil menghasilkan aplikasi dengan waktu rendering instan dan navigasi scrolling yang mulus. Penggunaan pola MVVM memastikan struktur kode lebih rapi dan mudah dirawat, sementara fitur local caching memungkinkan pengguna tetap membaca artikel yang sudah dimuat meskipun tanpa koneksi internet."
+    }
+  },
+  {
+    "title": "AESI LMS",
+    "role": "Backend Developer",
+    "description": {
+      "en": "A back-end REST API for a hybrid B2C and B2B learning platform, covering course sales, corporate seat management, assessments, and verifiable certificates.",
+      "id": "Backend REST API untuk platform pembelajaran hybrid B2C dan B2B, mencakup penjualan kursus, manajemen kursi korporasi, penilaian, dan sertifikat yang dapat diverifikasi."
+    },
+    "year": "2026",
+    "tags": [
+      "PHP",
+      "Laravel",
+      "PostgreSQL",
+      "Redis",
+      "REST API",
+      "Docker"
+    ],
+    "cover": "/projects/no-image.png",
+    "link": null,
+    "repo": null,
+    "featured": false,
+    "problem": {
+      "en": "The platform had to serve individual learners and companies at once, each with different purchasing, enrollment, and reporting needs. Multiple roles (admin, trainer, corporate admin, student), several external services, and heavy tasks such as certificate generation and payment processing all had to work reliably together.",
+      "id": "Platform harus melayani pembelajar individu dan perusahaan sekaligus, masing-masing dengan kebutuhan pembelian, pendaftaran, dan pelaporan yang berbeda. Banyak peran (admin, trainer, admin korporasi, siswa), beberapa layanan eksternal, serta tugas berat seperti pembuatan sertifikat dan pemrosesan pembayaran harus bekerja andal bersama."
+    },
+    "planning": {
+      "en": "I planned a versioned API with clear role boundaries: individual purchase and free enrollment, corporate seat entitlements with employee invitations, a course structure of courses, modules, and lessons with bilingual content, progress tracking, quizzes and assignments, and certificate claiming with public verification. Long-running work was scheduled for background queues from the start.",
+      "id": "Saya merencanakan API berversi dengan batas peran yang jelas: pembelian individu dan pendaftaran gratis, kuota kursi korporasi dengan undangan karyawan, struktur kursus berupa kursus, modul, dan lesson dengan konten bilingual, pelacakan progres, kuis dan tugas, serta klaim sertifikat dengan verifikasi publik. Pekerjaan berat sejak awal dijadwalkan di antrean latar belakang."
+    },
+    "architecture": {
+      "en": "Built on Laravel with a Controller, Service, and Model pattern and versioned /api/v1 endpoints. PostgreSQL uses separate operational and CMS databases with UUID keys and soft deletes; Redis powers queues and caching; MinIO (S3-compatible) stores files through presigned uploads. Laravel Sanctum with refresh-token rotation and Google login handles authentication, and Spatie Permission handles roles. Xendit, Bunny Stream, Mailgun, Google Translate, and Gotenberg are integrated, with jobs for certificates, payment webhooks, and emails. The API is documented with Swagger and covered by PHPUnit tests.",
+      "id": "Dibangun dengan Laravel menggunakan pola Controller, Service, dan Model serta endpoint berversi /api/v1. PostgreSQL memakai database operasional dan CMS terpisah dengan kunci UUID dan soft delete; Redis untuk antrean dan caching; MinIO (kompatibel S3) menyimpan file melalui presigned upload. Laravel Sanctum dengan rotasi refresh token dan login Google menangani autentikasi, sedangkan Spatie Permission mengatur peran. Xendit, Bunny Stream, Mailgun, Google Translate, dan Gotenberg diintegrasikan, dengan job untuk sertifikat, webhook pembayaran, dan email. API didokumentasikan dengan Swagger dan diuji dengan PHPUnit."
+    },
+    "result": {
+      "en": "The API supports the full learner journey from purchase or enrollment to a PDF certificate with a unique credential ID and QR code for public verification. Corporate clients can allocate course seats and monitor employee progress, while background queues keep payments and document generation responsive.",
+      "id": "API mendukung seluruh alur belajar mulai dari pembelian atau pendaftaran hingga sertifikat PDF dengan ID kredensial unik dan kode QR untuk verifikasi publik. Klien korporasi dapat membagikan kursi kursus dan memantau progres karyawan, sementara antrean latar belakang menjaga pembayaran dan pembuatan dokumen tetap responsif."
     }
   }
 ]

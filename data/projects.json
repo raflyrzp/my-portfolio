@@ -378,5 +378,44 @@
       "en": "The API supports the full learner journey from purchase or enrollment to a PDF certificate with a unique credential ID and QR code for public verification. Corporate clients can allocate course seats and monitor employee progress, while background queues keep payments and document generation responsive.",
       "id": "API mendukung seluruh alur belajar mulai dari pembelian atau pendaftaran hingga sertifikat PDF dengan ID kredensial unik dan kode QR untuk verifikasi publik. Klien korporasi dapat membagikan kursi kursus dan memantau progres karyawan, sementara antrean latar belakang menjaga pembayaran dan pembuatan dokumen tetap responsif."
     }
+  },
+  {
+    "title": "FabriCore ERP",
+    "role": "Fullstack Developer",
+    "description": {
+      "en": "An integrated manufacturing ERP that connects purchasing, inventory, production, sales, finance, and payroll in one flow, with automatic double-entry journals and tiered approvals.",
+      "id": "ERP manufaktur terintegrasi yang menghubungkan pembelian, gudang, produksi, penjualan, keuangan, dan penggajian dalam satu alur, dengan jurnal double-entry otomatis dan approval bertingkat."
+    },
+    "year": "2026",
+    "tags": [
+      "Laravel",
+      "PHP",
+      "PostgreSQL",
+      "Redis",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Docker"
+    ],
+    "cover": "/projects/no-image.png",
+    "link": null,
+    "repo": null,
+    "featured": false,
+    "problem": {
+      "en": "Manufacturing operations are often split across disconnected tools for purchasing, stock, production, sales, and accounting. That makes costs hard to trace, stock and money figures easy to get out of sync, and important documents easy to approve without proper control.",
+      "id": "Operasional manufaktur sering terpecah di berbagai alat terpisah untuk pembelian, stok, produksi, penjualan, dan akuntansi. Akibatnya biaya sulit ditelusuri, angka stok dan keuangan mudah tidak sinkron, dan dokumen penting mudah disetujui tanpa kontrol yang memadai."
+    },
+    "planning": {
+      "en": "I designed one business flow of Purchasing, Inventory, Production, Sales, and Finance, with HR/payroll and a polymorphic approval engine around it. Every operational transaction automatically produces an accounting journal, stock is tracked per lot for end-to-end traceability, and key documents pass multi-level approval with segregation of duties.",
+      "id": "Saya merancang satu alur bisnis Pembelian, Gudang, Produksi, Penjualan, dan Keuangan, dengan SDM/penggajian dan approval engine polimorfik di sekelilingnya. Setiap transaksi operasional otomatis menghasilkan jurnal akuntansi, stok dilacak per lot agar dapat ditelusuri dari hulu ke hilir, dan dokumen penting melewati approval bertingkat dengan pemisahan tugas."
+    },
+    "architecture": {
+      "en": "The back end is a Laravel 13 modular monolith (PHP 8.4, strict types) with thin controllers following FormRequest, DTO, Action/Service, Resource flow, on PostgreSQL with Redis and Sanctum authentication. Stock movements, approvals, goods receipts, and shipments run in transactions with pessimistic locking in a fixed row order to avoid deadlocks. Ledgers are immutable, and money and quantities use DECIMAL(18,4) with bcmath instead of floats. Inventory uses FEFO/FIFO lot allocation with perpetual Moving Average costing. The front end is Next.js 16 and React 19 in strict TypeScript, with TanStack Query, Zod, and a feature-sliced structure, tested with Vitest and MSW.",
+      "id": "Backend berupa modular monolith Laravel 13 (PHP 8.4, strict types) dengan controller tipis mengikuti alur FormRequest, DTO, Action/Service, Resource, di atas PostgreSQL, Redis, dan autentikasi Sanctum. Pergerakan stok, approval, penerimaan barang, dan pengiriman berjalan dalam transaksi dengan pessimistic locking berurutan untuk mencegah deadlock. Ledger bersifat immutable, serta uang dan kuantitas memakai DECIMAL(18,4) dengan bcmath, bukan float. Inventory memakai alokasi lot FEFO/FIFO dengan costing Moving Average perpetual. Frontend memakai Next.js 16 dan React 19 dengan TypeScript strict, TanStack Query, Zod, dan struktur feature-sliced, diuji dengan Vitest dan MSW."
+    },
+    "result": {
+      "en": "The system covers the whole flow from raw-material purchase to finished-goods delivery, with automatic journals, a trial balance, inventory valuation, and production cost variance reports. Any lot can be traced from origin through production to the customer, and the audit-ready design keeps stock and financial data accurate under concurrent transactions.",
+      "id": "Sistem mencakup seluruh alur dari pembelian bahan baku hingga pengiriman barang jadi, lengkap dengan jurnal otomatis, trial balance, valuasi persediaan, dan laporan selisih biaya produksi. Setiap lot dapat ditelusuri dari asal, produksi, hingga pelanggan, dan desain siap audit menjaga data stok dan keuangan tetap akurat meski transaksi berlangsung bersamaan."
+    }
   }
 ]
